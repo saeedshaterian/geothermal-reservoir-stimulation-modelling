@@ -1,0 +1,64 @@
+{
+  "dataset_title": "B9 Laboratory Permeability Observations",
+  "dataset_version": "1.0.0",
+  "researcher": "Saeed Shaterian Bidgoli",
+  "source": {
+    "type": "Master's thesis experimental dataset",
+    "thesis_title": "Hysteresis of Reservoir Rock Petrophysical Properties Due to Changes in Hydrostatic Pressure and Drilling Mud Weight",
+    "institution": "Science and Research Branch, Islamic Azad University",
+    "thesis_year": 2017
+  },
+  "dataset_file": "permeability_observations.csv",
+  "dataset_sha256": "748e4376f47ca2e90be1f1fd2a3abca7898561d84a810daff1c747a1f3556bab",
+  "records": 72,
+  "sample_count": 1,
+  "sample_identifier": "B9",
+  "rock_type": "Carbonate limestone",
+  "measurement_pressure_unit": "psi",
+  "permeability_unit": "mD",
+  "rest_time_unit": "hours",
+  "measurement_pressure_levels_psi": [
+    800,
+    1500,
+    2200,
+    2900,
+    3600,
+    4300,
+    5000,
+    5700
+  ],
+  "historical_loading_pressures_psi": [
+    5000,
+    7000
+  ],
+  "stage_time_groups": 9,
+  "redistribution_permission": "confirmed_by_project_author",
+  "publication_status": "approved_for_public_release",
+  "reuse_license": "CC-BY-4.0",
+  "data_quality": {
+    "duplicate_experimental_keys": 0,
+    "missing_values": 0,
+    "matched_pressure_records": 72,
+    "historical_permeability_reconciliation": true,
+    "sha256_integrity_verified": true
+  },
+  "excluded_properties": [
+    "porosity",
+    "pore_volume",
+    "pore_compressibility"
+  ],
+  "limitations": [
+    "The dataset represents one carbonate rock sample.",
+    "Historical loading pressure differs from laboratory measurement pressure.",
+    "Measurement pressure must not be interpreted directly as effective stress or reservoir pore pressure.",
+    "Zero recorded rest time identifies loading stages rather than recovery measurements.",
+    "The dataset does not contain measured geothermal stimulation enhancement.",
+    "Field-scale geothermal applications remain exploratory.",
+    "Porosity-related properties are excluded pending verification against original laboratory tables."
+  ],
+  "license_name": "Creative Commons Attribution 4.0 International",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_legal_code": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "license_authorization": "confirmed_by_project_author",
+  "license_scope": "Public dataset and original associated data documentation for which the project author holds licensing authority."
+}

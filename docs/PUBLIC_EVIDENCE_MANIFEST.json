@@ -1,0 +1,350 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-04T08:44:23.321818+00:00",
+  "project": "geothermal-reservoir-stimulation-modelling",
+  "purpose": "Public evidence provenance and integrity",
+  "scientific_baseline": {
+    "files_verified": 80,
+    "non_plotting_scripts_verified": 7,
+    "research_figures_verified": 37,
+    "scientific_results_modified": false
+  },
+  "public_figures": [
+    {
+      "source": "figures/phase06/01_permeability_histories.png",
+      "public_path": "docs/figures/01_permeability_histories.png",
+      "original_public_sha256": "1f5e623b47f1a8809be208dccb1e63cafe7d4a8ead5a19e0e22fb21b55edb829",
+      "source_sha256": "d7eee1673147b3071a381804e84f2952495fdae1033d709451cf3e0007c23533",
+      "public_sha256": "d7eee1673147b3071a381804e84f2952495fdae1033d709451cf3e0007c23533",
+      "updated": true,
+      "width_px": 3900,
+      "height_px": 1500,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 334660,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase03/02_productivity_radius_sensitivity.png",
+      "public_path": "docs/figures/02_productivity_radius_sensitivity.png",
+      "original_public_sha256": "eaa842d4fe0bec7ff7f711e7c627e676196ae666281e5def38c63f60fca0405e",
+      "source_sha256": "eaa842d4fe0bec7ff7f711e7c627e676196ae666281e5def38c63f60fca0405e",
+      "public_sha256": "eaa842d4fe0bec7ff7f711e7c627e676196ae666281e5def38c63f60fca0405e",
+      "updated": false,
+      "width_px": 3000,
+      "height_px": 1800,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 246054,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase04/01_pressure_profiles.png",
+      "public_path": "docs/figures/03_pressure_profiles.png",
+      "original_public_sha256": "bd98c241ca4fca92625df06a1c172c0e739d048916f4c04c06d3e17ab4814006",
+      "source_sha256": "bd98c241ca4fca92625df06a1c172c0e739d048916f4c04c06d3e17ab4814006",
+      "public_sha256": "bd98c241ca4fca92625df06a1c172c0e739d048916f4c04c06d3e17ab4814006",
+      "updated": false,
+      "width_px": 3000,
+      "height_px": 1800,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 281306,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase04/02_grid_convergence.png",
+      "public_path": "docs/figures/04_grid_convergence.png",
+      "original_public_sha256": "fd6770cea377978269022dca001cb0b11ed4649fb092e8c40b4098e41b7c0f14",
+      "source_sha256": "fd6770cea377978269022dca001cb0b11ed4649fb092e8c40b4098e41b7c0f14",
+      "public_sha256": "fd6770cea377978269022dca001cb0b11ed4649fb092e8c40b4098e41b7c0f14",
+      "updated": false,
+      "width_px": 2700,
+      "height_px": 1800,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 229256,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase05/01_extended_error_heatmap.png",
+      "public_path": "docs/figures/05_extended_error_heatmap.png",
+      "original_public_sha256": "7429df2c3f945f62ceb32b34d3c038b720d77ff72e3fcb62cd6a9bd5c3a89291",
+      "source_sha256": "c7e3c90ee67675330c23c84949ba593acaf39be0a9863af27697ec4dfc863812",
+      "public_sha256": "c7e3c90ee67675330c23c84949ba593acaf39be0a9863af27697ec4dfc863812",
+      "updated": true,
+      "width_px": 3300,
+      "height_px": 2100,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 162613,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase06/02_productivity_envelopes.png",
+      "public_path": "docs/figures/06_productivity_envelopes.png",
+      "original_public_sha256": "6f633ea24519b88013fd3199a6cbe5083abcb71d995b7354bfffd56be175d1b3",
+      "source_sha256": "bf2eeb9f8aa8c436d9df6412694c3cbe23b48f29deb8e4e1073b1665e6420bb9",
+      "public_sha256": "bf2eeb9f8aa8c436d9df6412694c3cbe23b48f29deb8e4e1073b1665e6420bb9",
+      "updated": true,
+      "width_px": 3900,
+      "height_px": 1500,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 318793,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase06/04_interpolation_sensitivity.png",
+      "public_path": "docs/figures/07_interpolation_sensitivity.png",
+      "original_public_sha256": "e25a6a10cf2883a09b52da67cdf076c7442ba7acf39f9cd5d64899eebded361a",
+      "source_sha256": "89a0a09a02364efdbeedcbe336d533e65231ac47e11321641866bf56ccdc0e8b",
+      "public_sha256": "89a0a09a02364efdbeedcbe336d533e65231ac47e11321641866bf56ccdc0e8b",
+      "updated": true,
+      "width_px": 2700,
+      "height_px": 1800,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 150488,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase07/01_reference_thermal_power.png",
+      "public_path": "docs/figures/08_reference_thermal_power.png",
+      "original_public_sha256": "179754729c00bb69d92fc5c88aa7eb51509355c832ffc5aa0f4e31ca153f121f",
+      "source_sha256": "5a96a31d6b79c9291f3657415398de3baadd6a2e84d88f1d98a6888b6e46261d",
+      "public_sha256": "5a96a31d6b79c9291f3657415398de3baadd6a2e84d88f1d98a6888b6e46261d",
+      "updated": true,
+      "width_px": 3600,
+      "height_px": 2100,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 219133,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase07/04_stimulation_thermal_response.png",
+      "public_path": "docs/figures/09_stimulation_thermal_response.png",
+      "original_public_sha256": "02d321972bbbaedddea8f77805b58e6f020ea1596a1a7b371ffa5518cd2d0414",
+      "source_sha256": "cc9aff274b25e0540f6aa01e45c4d55d130237440af436f15c9ce0fb79fa3ce0",
+      "public_sha256": "cc9aff274b25e0540f6aa01e45c4d55d130237440af436f15c9ce0fb79fa3ce0",
+      "updated": true,
+      "width_px": 2700,
+      "height_px": 1800,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 186072,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase08/01_break_even_stimulation_cost.png",
+      "public_path": "docs/figures/10_break_even_stimulation_cost.png",
+      "original_public_sha256": "8a661779c01e271f42bd262c31ce875bf3f7d42b203a37152104bca7d730147c",
+      "source_sha256": "d66bd698c7799faddefc65d5c91c580ed47cd13b82cebcdd427edc5bc781e5b1",
+      "public_sha256": "d66bd698c7799faddefc65d5c91c580ed47cd13b82cebcdd427edc5bc781e5b1",
+      "updated": true,
+      "width_px": 2700,
+      "height_px": 1800,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 216274,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase08/03_full_project_LCOH.png",
+      "public_path": "docs/figures/11_full_project_LCOH.png",
+      "original_public_sha256": "085fe6e133dbd4f54d5d79f3c48ded6b1c473949bb45eb178ba8dde8543389fd",
+      "source_sha256": "3c544e5e1526ef59dccdb0a7a6400010a3158f94cd344cb75189c6395c22f11e",
+      "public_sha256": "3c544e5e1526ef59dccdb0a7a6400010a3158f94cd344cb75189c6395c22f11e",
+      "updated": true,
+      "width_px": 2700,
+      "height_px": 1800,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 256572,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase09/02_global_rank_sensitivity.png",
+      "public_path": "docs/figures/12_global_rank_sensitivity.png",
+      "original_public_sha256": "3b1ee116f5555a46f9e33f26fe662f4a98620f8a9d41ab397cbccdac5b53d601",
+      "source_sha256": "bae0fdab913f0d15c40bbc6806beca64e5e15847fde5ab3f1303c0e3b4f379d1",
+      "public_sha256": "bae0fdab913f0d15c40bbc6806beca64e5e15847fde5ab3f1303c0e3b4f379d1",
+      "updated": true,
+      "width_px": 3000,
+      "height_px": 2400,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 189384,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase09/05_NPV_uncertainty_intervals.png",
+      "public_path": "docs/figures/13_NPV_uncertainty_intervals.png",
+      "original_public_sha256": "80f1e3cb76605a9270e45dbea710f8e5e1f8b9141c7d25061c63751a373274ba",
+      "source_sha256": "97653db81d00352e3bf5de68f953e8b1b0a455e4a7a5fcb7475480a779925ff3",
+      "public_sha256": "97653db81d00352e3bf5de68f953e8b1b0a455e4a7a5fcb7475480a779925ff3",
+      "updated": true,
+      "width_px": 4500,
+      "height_px": 2400,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 210968,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase10/01_mean_NPV_convergence.png",
+      "public_path": "docs/figures/14_mean_NPV_convergence.png",
+      "original_public_sha256": "209f0570fcf3c1eee9472759829fa4f85d335d138e27242f8f0c40fec7e2a6ac",
+      "source_sha256": "d109e7d2ad57aee56925bad5d546bc1b8201ad38a2dd7cfdcda12c22902c21be",
+      "public_sha256": "d109e7d2ad57aee56925bad5d546bc1b8201ad38a2dd7cfdcda12c22902c21be",
+      "updated": true,
+      "width_px": 4500,
+      "height_px": 1800,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 219374,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase10/07_pareto_with_baseline_constant_pressure.png",
+      "public_path": "docs/figures/15_pareto_with_baseline.png",
+      "original_public_sha256": "9c37642f06c6a1c889899933addd4d96ebd0bedee511312c00159280687518ee",
+      "source_sha256": "380e802f64f40c3571b2267f37115a08ff696ef95ce2730e5def29ab6780523d",
+      "public_sha256": "380e802f64f40c3571b2267f37115a08ff696ef95ce2730e5def29ab6780523d",
+      "updated": true,
+      "width_px": 4500,
+      "height_px": 2100,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 237420,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    },
+    {
+      "source": "figures/phase10/08_economic_value_downside_risk.png",
+      "public_path": "docs/figures/16_economic_value_downside_risk.png",
+      "original_public_sha256": "9cd89bd4ec3a1bf5b6b4dda197e3709a995b440e2fa8427eb17ccf489e1ff660",
+      "source_sha256": "4974b12c0ff137745f75725d5190bf096a12672da9cd0f122d6d5cce95e22147",
+      "public_sha256": "4974b12c0ff137745f75725d5190bf096a12672da9cd0f122d6d5cce95e22147",
+      "updated": true,
+      "width_px": 4500,
+      "height_px": 2100,
+      "dpi": [
+        300.0,
+        300.0
+      ],
+      "size_bytes": 227777,
+      "transformation": "Exact byte-for-byte copy of final research figure"
+    }
+  ],
+  "public_verification_reports": [
+    {
+      "path": "docs/verification/01_analytical_verification.json",
+      "sha256": "1304dddeb4fa8b3eece07475ce00895477b29c7150c1c7ef65a27af3cff7ef7b"
+    },
+    {
+      "path": "docs/verification/02_numerical_verification.json",
+      "sha256": "27fe3582cd08517e987977a5488974924a17d2bc7c7c11f3b7eaa0b84435a409"
+    },
+    {
+      "path": "docs/verification/03_extended_numerical_verification.json",
+      "sha256": "56e5d39f9c717ea349ee0819d0cb232a6a82a9db5dd736b553ec15eec4959411"
+    },
+    {
+      "path": "docs/verification/04_history_integration.json",
+      "sha256": "26da882901f00c6c56436a3b00e002ae8dae5aba23878c9e233a2907e85670b6"
+    },
+    {
+      "path": "docs/verification/05_thermal_performance.json",
+      "sha256": "04bad19baab705e40092ceca29f907a114015bae44dd4edacdd1cebedca8f056"
+    },
+    {
+      "path": "docs/verification/06_economic_assessment.json",
+      "sha256": "ce3d10ba2ec03b69da0723ab2c5cf72cf420c67f89dae7e7c375db0a3c982dcc"
+    },
+    {
+      "path": "docs/verification/07_uncertainty_assessment.json",
+      "sha256": "c89c204ff13c7154afa771e63dd05ff7a7210c8aee594cc1a78b84ed7604b186"
+    },
+    {
+      "path": "docs/verification/08_statistical_convergence.json",
+      "sha256": "1ecc7ed505c63830d971b312cd094797a90f9e3214670104f20c160e3acb381d"
+    },
+    {
+      "path": "docs/verification/09_pareto_verification.json",
+      "sha256": "c337097c1f76306f55af741b57088ec82d94b84dcf1f0c63be0b9ce06222d216"
+    },
+    {
+      "path": "docs/verification/10_economic_regression.json",
+      "sha256": "276627c968f9a7abc5218ed763be3b87ae5d8a55c5ae473798da8193300bd995"
+    },
+    {
+      "path": "docs/verification/11_cleanroom_v2_regression.json",
+      "sha256": "672263a3ac1ae8ef3070a7677634dfc377dd3e54affd052566e7f2bd3fbeda0f"
+    },
+    {
+      "path": "docs/verification/12_licensing_verification.json",
+      "sha256": "53e2dd9f449c39277ffaae4e14954d241d3307b3d22d0bb929a6a99803f9970f"
+    }
+  ],
+  "cleanroom_report_provenance": {
+    "path": "docs/verification/11_cleanroom_v2_regression.json",
+    "original_sha256": "a8f8f03fba4fed6798cd851462e47533b34d828e59189e2474f2bace7db99c04",
+    "public_sha256": "672263a3ac1ae8ef3070a7677634dfc377dd3e54affd052566e7f2bd3fbeda0f",
+    "transformation": "Two local filesystem path values replaced with generic environment labels.",
+    "modified_fields": [
+      "original_project",
+      "cleanroom_project"
+    ],
+    "independent_third_party_replication": false
+  },
+  "limitations": [
+    "Computational verification is not field validation.",
+    "Uncertainty distributions are conditional on assumed input distributions.",
+    "Cleanroom reproduction was performed by the project author.",
+    "Final software regression tests must be rerun before release."
+  ],
+  "checks": {
+    "original_80_scientific_files_preserved": true,
+    "seven_non_plotting_AST_hashes_verified": true,
+    "source_scripts_unchanged_during_sync": true,
+    "all_37_research_figures_verified": true,
+    "research_figures_unchanged_during_sync": true,
+    "public_figure_inventory_preserved": true,
+    "sixteen_public_figures_match_sources": true,
+    "twelve_public_reports_preserved": true,
+    "all_public_changes_recorded": true,
+    "four_previous_reports_verified": true,
+    "sixteen_backup_files_verified": true
+  }
+}

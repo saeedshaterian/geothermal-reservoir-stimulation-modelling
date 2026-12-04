@@ -1,0 +1,62 @@
+
+# Python virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.json
+coverage.xml
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Private and generated experimental data
+data/raw/
+data/private/
+data/processed/
+
+# Generated computational results
+/outputs/
+/figures/
+# Local archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+~$*
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Citation validation environment
+/.venv-citation/
+
+# Local release and maintenance scripts
+/scripts/

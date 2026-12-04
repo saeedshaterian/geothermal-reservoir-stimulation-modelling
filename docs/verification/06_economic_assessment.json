@@ -1,0 +1,45 @@
+{
+    "economic_scenarios": 34992,
+    "reference_scenarios": 12,
+    "positive_full_project_cases": 10306,
+    "positive_incremental_cases": 24198,
+    "reference_assumptions": {
+        "lifetime_years": 20,
+        "discount_rate": 0.07,
+        "heat_price_EUR_MWh": 70,
+        "electricity_price_EUR_MWh": 150,
+        "base_capex_EUR": 1500000,
+        "stimulation_cost_EUR": 75000,
+        "annual_decline_rate": 0.0
+    },
+    "checks": {
+        "expected_scenario_count": true,
+        "expected_reference_count": true,
+        "finite_core_financial_results": true,
+        "positive_LCOH": true,
+        "positive_additional_heat": true,
+        "positive_incremental_LCOH": true,
+        "full_incremental_NPV_identity": true,
+        "break_even_NPV_identity": true,
+        "economic_decision_consistency": true,
+        "LCOH_NPV_sign_consistency": true,
+        "discount_factor_response": true,
+        "production_decline_response": true
+    },
+    "all_checks_passed": true,
+    "maximum_NPV_identity_error_EUR": 4.656612873077393e-10,
+    "limitations": [
+        "Illustrative economic assumptions.",
+        "No site-specific cost calibration.",
+        "Constant real heat and electricity prices.",
+        "No taxation or financing structure.",
+        "No residual asset value.",
+        "No construction lead time.",
+        "No explicit injection-well pumping model.",
+        "No independently validated thermal decline.",
+        "No calibrated stimulation cost-radius law.",
+        "Identical decline rates for baseline and stimulation.",
+        "Scenario shares are not probabilities.",
+        "No independent geothermal field validation."
+    ]
+}

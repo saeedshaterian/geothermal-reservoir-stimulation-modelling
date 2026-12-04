@@ -1,0 +1,68 @@
+{
+    "hydraulic_scenarios": 300,
+    "thermal_scenarios": 16200,
+    "reference_scenarios": 300,
+    "thermal_recovery_records": 6528,
+    "checks": {
+        "positive_thermal_power": true,
+        "positive_pump_power": true,
+        "finite_energy_results": true,
+        "linear_flow_scaling": true,
+        "linear_temperature_scaling": true,
+        "pump_efficiency_response": true,
+        "capacity_factor_response": true,
+        "annual_heat_energy_balance": true,
+        "annual_pump_energy_balance": true,
+        "heat_to_pump_ratio_identity": true,
+        "hydraulic_thermal_consistency": true,
+        "expected_hydraulic_scenarios": true,
+        "expected_thermal_scenarios": true,
+        "expected_reference_scenarios": true
+    },
+    "all_checks_passed": true,
+    "baseline_thermal_performance": {
+        "mass_flow_kg_s": 0.49872064180990344,
+        "delta_temperature_K": 80,
+        "thermal_power_kW": 166.7721826212317,
+        "pump_power_kW": 3.3248042787326897,
+        "annual_heat_MWh": 1314.8318877857907,
+        "annual_pump_electricity_MWh": 26.212756933528524,
+        "heat_to_pump_power_ratio": 50.16
+    },
+    "assumptions": {
+        "fluid_density_kg_m3": 1000.0,
+        "specific_heat_J_kg_K": 4180.0,
+        "production_temperatures_C": [
+            80,
+            120,
+            160
+        ],
+        "injection_temperatures_C": [
+            40,
+            60
+        ],
+        "pump_efficiencies": [
+            0.6,
+            0.75,
+            0.85
+        ],
+        "capacity_factors": [
+            0.8,
+            0.9,
+            0.95
+        ],
+        "pumping_pressure_proxy_Pa": 5000000.0
+    },
+    "limitations": [
+        "Conceptual steady-state thermal assessment.",
+        "Constant fluid density and heat capacity.",
+        "Fixed production and injection temperatures.",
+        "No thermal breakthrough modelling.",
+        "No reservoir heat depletion modelling.",
+        "Pumping pressure approximated by model drawdown.",
+        "No injection well or surface pressure losses.",
+        "No temperature-dependent hydraulic properties.",
+        "Annualized snapshots are not production forecasts.",
+        "No independent geothermal field validation."
+    ]
+}

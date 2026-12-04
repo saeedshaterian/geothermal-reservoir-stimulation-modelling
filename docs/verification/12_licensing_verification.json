@@ -1,0 +1,38 @@
+{
+  "phase": "16E",
+  "software_license": "MIT",
+  "data_license": "CC-BY-4.0",
+  "documentation_license": "CC-BY-4.0",
+  "copyright_holder": "Saeed Shaterian Bidgoli",
+  "copyright_year": 2026,
+  "dataset_sha256_before": "748e4376f47ca2e90be1f1fd2a3abca7898561d84a810daff1c747a1f3556bab",
+  "dataset_sha256_after": "748e4376f47ca2e90be1f1fd2a3abca7898561d84a810daff1c747a1f3556bab",
+  "checks": {
+    "license_files_present": true,
+    "license_files_nonempty": true,
+    "mit_license_identified": true,
+    "data_license_updated": true,
+    "license_authorization_recorded": true,
+    "experimental_dataset_unchanged": true,
+    "experimental_dataset_hash_verified": true,
+    "root_readme_license_links_present": true,
+    "data_readme_license_present": true,
+    "root_readme_heading_count_preserved": true,
+    "root_readme_final_statement_preserved": true,
+    "metadata_json_valid": true
+  },
+  "checks_passed": 12,
+  "checks_total": 12,
+  "all_checks_passed": true,
+  "manual_review_candidates": [],
+  "file_hashes": {
+    "LICENSE": "7d7ec1d6b13d1d892bcc24e5ed4544006ceeab719e75aaa6d99dacef94ca945f",
+    "LICENSE-DATA": "1981ef6a9719720f039c75664715461ffb6387ad9f4180dd050a1790d0840b3e",
+    "LICENSE-DOCUMENTATION": "8525c6c22f9119cc2738bdde77866da22b228770a33202974d5f1877880b8517",
+    "LICENSING.md": "34c30da510a422fffd2de8f4975e4121e63778b485f932d5d73b2cbb34a5112c",
+    "data\\public\\permeability_observations.csv": "748e4376f47ca2e90be1f1fd2a3abca7898561d84a810daff1c747a1f3556bab",
+    "data\\public\\data_provenance.json": "473e45e3de065dd1d45bb5cb16c0b0e6910eeb751221fff3e4df57a283a9e414",
+    "data\\public\\README.md": "63f7ed5095b184b47df090d4b44fc17f0dc33e25b07aade21a6434d3c1a5e003",
+    "README.md": "277e8cbbb402aa530425e2d3e0fe180901a99d991854a593614011ae1ef7bece"
+  }
+}

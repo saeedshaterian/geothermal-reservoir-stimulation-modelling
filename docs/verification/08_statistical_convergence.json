@@ -1,0 +1,46 @@
+{
+    "sample_sizes": [
+        500,
+        1000,
+        2500,
+        5000,
+        10000,
+        20000
+    ],
+    "seeds": [
+        42,
+        123,
+        2026,
+        31415,
+        98765
+    ],
+    "design_count": 4,
+    "design_evaluations": 120,
+    "total_simulations": 780000,
+    "reference_sample_size": 20000,
+    "metrics_at_10000_samples": 20,
+    "stable_metrics_at_10000_samples": 20,
+    "verification_checks": {
+        "expected_run_count": true,
+        "expected_simulation_count": true,
+        "unique_run_keys": true,
+        "finite_metric_values": true,
+        "positive_share_bounds": true,
+        "ordered_NPV_quantiles": true,
+        "positive_LCOH": true,
+        "complete_seed_groups": true,
+        "nonnegative_standard_deviations": true,
+        "expected_summary_count": true
+    },
+    "all_checks_passed": true,
+    "figures_generated": 6,
+    "limitations": [
+        "Input distributions are hypothetical.",
+        "The 20000-sample result is not exact.",
+        "Five seeds provide a limited assessment.",
+        "Convergence thresholds are exploratory.",
+        "Shaded bands represent between-seed standard deviations, not confidence intervals.",
+        "Positive NPV shares are conditional on the assumed input distributions.",
+        "Design ranking covers selected designs only."
+    ]
+}

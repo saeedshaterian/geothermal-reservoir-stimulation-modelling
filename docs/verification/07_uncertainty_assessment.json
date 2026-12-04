@@ -1,0 +1,151 @@
+{
+    "random_seed": 42,
+    "samples": 10000,
+    "uncertain_parameters": 16,
+    "operating_modes": 2,
+    "designs": 24,
+    "simulations": 240000,
+    "lifetime_years": 20,
+    "sensitivity_coefficients": 1152,
+    "maximum_NPV_identity_error_EUR": 3.725290298461914e-08,
+    "phase08_reconciliation": {
+        "stimulation_cost_error_EUR": 0.0,
+        "incremental_NPV_error_EUR": 2.907472662627697e-08,
+        "full_project_NPV_error_EUR": 2.1047890186309814e-07,
+        "LCOH_error_EUR_MWh": 1.8900436771218665e-11
+    },
+    "checks": {
+        "expected_sample_count": true,
+        "expected_simulation_count": true,
+        "expected_design_count": true,
+        "expected_sensitivity_count": true,
+        "sampling_bounds": true,
+        "reproducible_sampling": true,
+        "finite_numeric_results": true,
+        "positive_LCOH": true,
+        "positive_stimulation_cost": true,
+        "NPV_identity": true,
+        "break_even_decision_consistency": true,
+        "constant_pressure_heat_increase": true,
+        "constant_pressure_electricity_increase": true,
+        "constant_flow_heat_identity": true,
+        "constant_flow_electricity_savings": true,
+        "zero_stimulation_NPV_identity": true,
+        "zero_stimulation_cost": true,
+        "phase08_reference_reconciliation": true
+    },
+    "all_checks_passed": true,
+    "parameter_distributions": {
+        "reservoir_k_mD": {
+            "distribution": "triangular",
+            "minimum": 0.4,
+            "mode": 0.822,
+            "maximum": 1.5
+        },
+        "thickness_m": {
+            "distribution": "triangular",
+            "minimum": 30.0,
+            "mode": 50.0,
+            "maximum": 80.0
+        },
+        "viscosity_mPa_s": {
+            "distribution": "triangular",
+            "minimum": 0.2,
+            "mode": 0.3,
+            "maximum": 0.6
+        },
+        "drawdown_MPa": {
+            "distribution": "triangular",
+            "minimum": 3.0,
+            "mode": 5.0,
+            "maximum": 8.0
+        },
+        "production_temperature_C": {
+            "distribution": "triangular",
+            "minimum": 80.0,
+            "mode": 120.0,
+            "maximum": 160.0
+        },
+        "injection_temperature_C": {
+            "distribution": "triangular",
+            "minimum": 30.0,
+            "mode": 40.0,
+            "maximum": 60.0
+        },
+        "pump_efficiency": {
+            "distribution": "triangular",
+            "minimum": 0.6,
+            "mode": 0.75,
+            "maximum": 0.85
+        },
+        "capacity_factor": {
+            "distribution": "triangular",
+            "minimum": 0.8,
+            "mode": 0.9,
+            "maximum": 0.95
+        },
+        "heat_price_EUR_MWh": {
+            "distribution": "triangular",
+            "minimum": 40.0,
+            "mode": 70.0,
+            "maximum": 100.0
+        },
+        "electricity_price_EUR_MWh": {
+            "distribution": "triangular",
+            "minimum": 80.0,
+            "mode": 150.0,
+            "maximum": 250.0
+        },
+        "discount_rate": {
+            "distribution": "triangular",
+            "minimum": 0.04,
+            "mode": 0.07,
+            "maximum": 0.1
+        },
+        "base_capex_EUR": {
+            "distribution": "triangular",
+            "minimum": 500000.0,
+            "mode": 1500000.0,
+            "maximum": 3000000.0
+        },
+        "annual_decline": {
+            "distribution": "triangular",
+            "minimum": 0.0,
+            "mode": 0.01,
+            "maximum": 0.03
+        },
+        "stimulation_decay": {
+            "distribution": "triangular",
+            "minimum": 0.0,
+            "mode": 0.02,
+            "maximum": 0.08
+        },
+        "cost_radius_exponent": {
+            "distribution": "triangular",
+            "minimum": 0.5,
+            "mode": 1.0,
+            "maximum": 2.0
+        },
+        "cost_multiplier_exponent": {
+            "distribution": "triangular",
+            "minimum": 0.3,
+            "mode": 0.7,
+            "maximum": 1.2
+        }
+    },
+    "limitations": [
+        "Illustrative independent input distributions.",
+        "No empirical probability calibration.",
+        "No calibrated stimulation cost model.",
+        "No independently validated stimulation decay.",
+        "Prescribed transmissibility decline.",
+        "Constant-flow mode follows baseline decline.",
+        "No coupled thermal transport simulation.",
+        "No injection well pressure losses.",
+        "Constant fluid density and heat capacity.",
+        "Spearman correlation is not variance decomposition.",
+        "Scenario quantiles are not confidence intervals.",
+        "No independent geothermal field validation.",
+        "Pareto candidates depend on assumed objectives."
+    ]
+}

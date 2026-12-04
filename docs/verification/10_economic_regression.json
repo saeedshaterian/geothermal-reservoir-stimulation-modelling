@@ -1,0 +1,30 @@
+{
+    "phase": "14C_economic_regression",
+    "relative_tolerance": 1e-10,
+    "absolute_tolerance": 1e-08,
+    "baseline_files_verified": 46,
+    "csv_files_compared": 3,
+    "byte_identical_csv_files": 3,
+    "columns_compared": 66,
+    "unexpected_column_changes": 0,
+    "payback_cells_changed": 0,
+    "missing_csv_files": [],
+    "added_csv_files": [],
+    "json_comparisons": [
+        {
+            "file": "economic_assessment_report.json",
+            "difference_count": 0,
+            "different_paths": []
+        }
+    ],
+    "checks": {
+        "baseline_integrity": true,
+        "csv_files_present": true,
+        "no_missing_csv_files": true,
+        "no_added_csv_files": true,
+        "no_unexpected_csv_changes": true,
+        "json_file_sets_unchanged": true
+    },
+    "all_structural_checks_passed": true,
+    "manual_review_required": false
+}

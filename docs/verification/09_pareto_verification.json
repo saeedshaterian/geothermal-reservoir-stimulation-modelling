@@ -1,0 +1,53 @@
+{
+    "sample_count": 10000,
+    "seed": 42,
+    "total_designs": 26,
+    "baseline_designs": 2,
+    "stimulated_designs": 24,
+    "total_simulations": 260000,
+    "objectives": [
+        "mean_incremental_NPV_EUR",
+        "NPV_q05_EUR",
+        "mean_LCOH_EUR_MWh",
+        "mean_stimulation_cost_EUR"
+    ],
+    "pareto_efficient_designs": 9,
+    "pareto_counts_by_mode": {
+        "constant_flow": 1,
+        "constant_pressure": 8
+    },
+    "designs_dominated_by_baseline": 15,
+    "verification_checks": {
+        "expected_design_count": true,
+        "expected_simulation_count": true,
+        "unique_design_identifiers": true,
+        "two_unstimulated_baselines": true,
+        "expected_stimulated_designs": true,
+        "finite_objectives": true,
+        "zero_baseline_stimulation_cost": true,
+        "zero_baseline_incremental_NPV": true,
+        "zero_baseline_downside_NPV": true,
+        "positive_stimulated_costs": true,
+        "positive_LCOH": true,
+        "baseline_LCOH_mode_consistency": true,
+        "dominance_positive_example": true,
+        "dominance_reverse_example": true,
+        "equal_designs_do_not_dominate": true,
+        "tradeoff_designs_do_not_dominate": true,
+        "pareto_status_consistency": true,
+        "expected_objective_sensitivity_rows": true,
+        "no_dominated_pareto_designs": true
+    },
+    "all_checks_passed": true,
+    "figures_generated": 4,
+    "limitations": [
+        "Pareto analysis covers discrete designs only.",
+        "Operating modes are evaluated separately.",
+        "The stimulation cost model is hypothetical.",
+        "Input distributions are not field-calibrated.",
+        "The baseline radius is a numerical placeholder.",
+        "Pareto efficiency depends on objective selection.",
+        "Positive incremental NPV does not imply positive full-project NPV.",
+        "The analysis does not establish a field-validated global optimum."
+    ]
+}

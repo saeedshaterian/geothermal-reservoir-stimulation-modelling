@@ -1,0 +1,48 @@
+
+cff-version: 1.2.0
+
+message: "If you use this research software, please cite it using the metadata provided below."
+
+title: "Laboratory-Informed Near-Wellbore Flow Modelling and Risk-Based Techno-Economic Assessment of Tight Geothermal Reservoir Stimulation"
+
+type: software
+
+authors:
+  - family-names: "Shaterian Bidgoli"
+    given-names: "Saeed"
+
+version: "1.0.0"
+
+repository-code: "https://github.com/saeedshaterian/geothermal-reservoir-stimulation-modelling"
+
+license: MIT
+
+abstract: >-
+  A laboratory-informed computational research framework for
+  investigating permeability hysteresis, near-wellbore radial flow,
+  hypothetical reservoir stimulation, geothermal thermal performance,
+  techno-economic feasibility, and uncertainty-aware design assessment.
+  The framework integrates experimental permeability observations,
+  analytical radial-flow solutions, finite-volume numerical modelling,
+  recovery-history interpolation, economic evaluation, Latin Hypercube
+  sampling, statistical convergence analysis, and multi-objective
+  Pareto assessment. Computational verification and author-conducted
+  cleanroom reproducibility are documented. Independent experimental
+  and field-scale validation remain pending.
+
+keywords:
+  - geothermal energy
+  - tight geothermal reservoirs
+  - reservoir stimulation
+  - permeability hysteresis
+  - near-wellbore modelling
+  - radial flow
+  - finite volume method
+  - reservoir engineering
+  - techno-economic assessment
+  - uncertainty quantification
+  - Latin Hypercube sampling
+  - Pareto optimization
+  - scientific computing
+  - computational reproducibility
+  - Python

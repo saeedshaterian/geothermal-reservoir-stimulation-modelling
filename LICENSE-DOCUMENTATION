@@ -1,0 +1,81 @@
+
+DOCUMENTATION AND SCIENTIFIC FIGURES LICENSE
+
+Creative Commons Attribution 4.0 International
+SPDX-License-Identifier: CC-BY-4.0
+
+Copyright (c) 2026 Saeed Shaterian Bidgoli
+
+Project:
+Laboratory-Informed Near-Wellbore Flow Modelling and Risk-Based
+Techno-Economic Assessment of Tight Geothermal Reservoir Stimulation
+
+Licensed Material
+-----------------
+
+This license applies to original project documentation, research
+reports, scientific illustrations, generated figures and explanatory
+materials released by the project author, including applicable
+materials under:
+
+README.md
+docs/
+reports/
+
+License
+-------
+
+The licensed material is made available under the Creative Commons
+Attribution 4.0 International Public License.
+
+Official license summary:
+https://creativecommons.org/licenses/by/4.0/
+
+Official legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Users may share and adapt the licensed material, including for
+commercial purposes, subject to the terms of the license.
+
+Attribution
+-----------
+
+When required by the license, users must provide appropriate credit,
+include a reference to the license, and indicate whether changes
+have been made.
+
+Suggested attribution:
+
+Saeed Shaterian Bidgoli (2026).
+Laboratory-Informed Near-Wellbore Flow Modelling and Risk-Based
+Techno-Economic Assessment of Tight Geothermal Reservoir Stimulation.
+
+Independent computational research project.
+Licensed under CC BY 4.0.
+
+Scope and Exclusions
+--------------------
+
+Third-party publications, externally sourced illustrations,
+institutional logos, trademarks and separately licensed materials
+are not automatically covered by this license.
+
+Software source code and software tests are licensed separately
+under the MIT License.
+
+The experimental dataset is covered by LICENSE-DATA.
+
+Scientific Status
+-----------------
+
+The documentation describes an exploratory, laboratory-informed,
+computationally verified and reproducible research framework.
+
+Independent external field-scale validation and formal scientific
+peer review remain outstanding.
+
+Permission to reuse the material does not imply scientific
+endorsement, institutional affiliation or validation of a
+particular engineering application.
+
+The official CC BY 4.0 legal code governs the licensed material.

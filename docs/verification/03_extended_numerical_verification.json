@@ -1,0 +1,20 @@
+{
+    "simulations": 384,
+    "physical_tests": 16,
+    "convergence_cases": 64,
+    "checks": {
+        "expected_simulation_count": true,
+        "all_numeric_results_finite": true,
+        "positive_flow_rates": true,
+        "monotonic_pressure": true,
+        "global_mass_balance": true,
+        "local_mass_balance": true,
+        "log_integrated_accuracy": true,
+        "standard_fine_grid_accuracy": true,
+        "standard_error_reduction": true,
+        "physical_consistency": true
+    },
+    "all_checks_passed": true,
+    "scope": "Extended steady-state radial Darcy-flow numerical verification.",
+    "limitation": "Interface-aligned meshes; hypothetical permeability contrasts; no independent field validation."
+}

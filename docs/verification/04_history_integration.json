@@ -1,0 +1,35 @@
+{
+    "laboratory_records": 72,
+    "recovery_curves": 16,
+    "interpolated_records": 3264,
+    "productivity_scenarios": 13056,
+    "fvm_crosschecks": 192,
+    "checks": {
+        "expected_laboratory_records": true,
+        "expected_recovery_curves": true,
+        "expected_fvm_crosschecks": true,
+        "interpolation_anchor_accuracy": true,
+        "bounded_interpolation": true,
+        "positive_interpolation": true,
+        "finite_interpolation": true,
+        "positive_productivity": true,
+        "finite_productivity": true,
+        "fvm_crosscheck_accuracy": true,
+        "fvm_mass_balance": true
+    },
+    "all_checks_passed": true,
+    "model_type": "Quasi-steady radial flow driven by laboratory-informed permeability ratios.",
+    "reservoir_reference_permeability_mD": 0.822,
+    "limitations": [
+        "One carbonate laboratory sample.",
+        "Three recovery times per pressure and history.",
+        "Interpolation is not predictive validation.",
+        "No extrapolation outside measured recovery times.",
+        "Loading reference is not a recovery measurement.",
+        "Laboratory pressure is not reservoir pore pressure.",
+        "Fixed reservoir permeability and geometry.",
+        "No transient pressure diffusion.",
+        "No coupled hydro-mechanical feedback.",
+        "No field-scale validation."
+    ]
+}

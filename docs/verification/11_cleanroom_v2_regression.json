@@ -1,0 +1,47 @@
+{
+  "phase": "15G",
+  "revision": "2.1",
+  "timestamp_utc": "2026-12-03T16:01:32.590945+00:00",
+  "original_project": "Original research environment",
+  "cleanroom_project": "Isolated cleanroom V2 environment",
+  "scope_method": "explicit_scientific_manifest",
+  "relative_tolerance": 1e-10,
+  "absolute_tolerance": 1e-08,
+  "expected_files": 43,
+  "compared_files": 43,
+  "original_scientific_inventory": 43,
+  "cleanroom_scientific_inventory": 43,
+  "passed": 43,
+  "failed": 0,
+  "missing": 0,
+  "stored_byte_identical": 42,
+  "content_byte_identical": 43,
+  "all_content_byte_identical": true,
+  "original_out_of_scope_count": 19,
+  "cleanroom_out_of_scope_count": 0,
+  "function_coverage": {
+    "status": "PASSED",
+    "match": true,
+    "categories": 5
+  },
+  "checks": {
+    "expected_file_count": true,
+    "matching_output_inventory": true,
+    "no_missing_files": true,
+    "no_failed_comparisons": true,
+    "all_numerical_comparisons_passed": true,
+    "scientific_function_coverage_matches": true
+  },
+  "checks_passed": 6,
+  "checks_total": 6,
+  "all_checks_passed": true,
+  "external_validation_completed": false,
+  "independent_third_party_replication": false,
+  "limitations": [
+    "Comparison covers 43 predefined scientific CSV outputs.",
+    "Historical project audit files are outside the scope.",
+    "Compressed file hashes may differ despite identical content.",
+    "Numerical equality uses specified tolerances.",
+    "Reproduction does not establish field-scale validity."
+  ]
+}

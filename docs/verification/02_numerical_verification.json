@@ -1,0 +1,28 @@
+{
+    "scenarios": 12,
+    "grid_levels": [
+        20,
+        40,
+        80,
+        160,
+        320,
+        640
+    ],
+    "methods": [
+        "standard",
+        "log_integrated"
+    ],
+    "total_simulations": 144,
+    "checks": {
+        "all_pressures_monotonic": true,
+        "all_production_rates_positive": true,
+        "global_mass_balance_pass": true,
+        "local_mass_balance_pass": true,
+        "log_integrated_benchmark_pass": true,
+        "standard_fine_grid_pass": true,
+        "standard_error_reduction_pass": true
+    },
+    "verification_passed": true,
+    "scope": "Numerical verification against steady two-zone radial Darcy flow.",
+    "limitation": "Not independent experimental or field-scale validation."
+}

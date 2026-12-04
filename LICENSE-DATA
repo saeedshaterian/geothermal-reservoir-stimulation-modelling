@@ -1,0 +1,88 @@
+
+DATA LICENSE
+
+Creative Commons Attribution 4.0 International
+SPDX-License-Identifier: CC-BY-4.0
+
+Copyright (c) 2026 Saeed Shaterian Bidgoli,
+to the extent of applicable copyright and database rights.
+
+Project:
+Laboratory-Informed Near-Wellbore Flow Modelling and Risk-Based
+Techno-Economic Assessment of Tight Geothermal Reservoir Stimulation
+
+Licensed Material
+-----------------
+
+This license applies to the experimental dataset and associated
+data documentation released by the project author under:
+
+data/public/
+
+The principal experimental dataset contains 72 reconciled permeability
+observations from carbonate limestone specimen B9.
+
+Original Research Source
+------------------------
+
+Saeed Shaterian Bidgoli (2017).
+
+Hysteresis of Reservoir Rock Petrophysical Properties Due to Changes
+in Hydrostatic Pressure and Drilling Mud Weight.
+
+MSc thesis, Petroleum Engineering,
+Islamic Azad University, Science and Research Branch,
+Tehran, Iran.
+
+License
+-------
+
+The licensed material is made available under the Creative Commons
+Attribution 4.0 International Public License.
+
+Official license summary:
+https://creativecommons.org/licenses/by/4.0/
+
+Official legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Users may share and adapt the licensed material, including for
+commercial purposes, subject to the terms of the license.
+
+Attribution
+-----------
+
+When required by the license, users must provide appropriate credit,
+include a reference to the license, and indicate whether changes
+have been made.
+
+Suggested attribution:
+
+Saeed Shaterian Bidgoli (2026).
+Geothermal Reservoir Stimulation Modelling:
+Reconciled Experimental Permeability Dataset, Version 1.0.0.
+Licensed under CC BY 4.0.
+
+Original experimental research: MSc thesis, 2017.
+
+Scope and Exclusions
+--------------------
+
+This license applies only to material for which the project author
+has authority to grant the stated rights.
+
+Private experimental archives, unpublished source records,
+third-party material and separately licensed content are not
+automatically covered by this license.
+
+Scientific Status
+-----------------
+
+The dataset represents one carbonate limestone specimen.
+
+The availability of the dataset under an open license does not
+constitute independent scientific validation, certification of
+measurement accuracy or confirmation of suitability for a
+particular engineering application.
+
+The official CC BY 4.0 legal code governs the licensed material.
