@@ -1,16 +1,18 @@
 
 # Laboratory-Informed Near-Wellbore Flow Modelling and Risk-Based Techno-Economic Assessment of Tight Geothermal Reservoir Stimulation
 
-**Author:** Saeed Shaterian Bidgoli, MSc Petroleum Engineering  
+**Author:** Saeed ShaterianBidgoli, MSc Petroleum Engineering
 **Research type:** Independent computational research  
 **Development period:** November-December 2026  
-**Release status:** Research release candidate
+**Release status:** Published research software (v1.0.0), archived in Zenodo
+
 
 ![Python](https://img.shields.io/badge/Python-3.12.10-blue)
 ![Tests](https://img.shields.io/badge/Tests-470%20passed-brightgreen)
 ![Reproducibility](https://img.shields.io/badge/Reproduced%20outputs-43%2F43-brightgreen)
 ![Scientific coverage](https://img.shields.io/badge/Scientific%20line%20coverage-65.75%25-blue)
 ![Field validation](https://img.shields.io/badge/Field%20validation-Pending-orange)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24827622.svg)](https://doi.org/10.5281/zenodo.24827622)
 
 ## 1. Research Overview
 
@@ -370,9 +372,28 @@ It is not presented as an institutional research project or an externally peer-r
 
 ## 20. Citation and Licensing
 
-Formal citation metadata and separate code and dataset licensing terms will be established before the public research release.
+Formal citation metadata are provided in `CITATION.cff`.
+Version 1.0.0 is permanently archived in Zenodo with a registered DOI.
+Software is licensed under the MIT License, while public research data
+and documentation are licensed under CC BY 4.0.
 
 Experimental dataset provenance is documented in `data/public/`.
+
+### Citation
+
+If you use this research software, please cite:
+
+ShaterianBidgoli, S. (2026).
+*Laboratory-Informed Near-Wellbore Flow Modelling and Risk-Based
+Techno-Economic Assessment of Tight Geothermal Reservoir Stimulation*
+(Version 1.0.0) [Computer software]. Zenodo.
+
+- Version-specific DOI: https://doi.org/10.5281/zenodo.24827622
+- Concept DOI: https://doi.org/10.5281/zenodo.24827621
+
+The software is computationally verified and laboratory-informed.
+Independent experimental replication and external field-scale
+validation remain pending.
 
 ## Research Status
 

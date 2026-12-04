@@ -1,6 +1,5 @@
 
 cff-version: 1.2.0
-
 message: "If you use this research software, please cite it using the metadata provided below."
 
 title: "Laboratory-Informed Near-Wellbore Flow Modelling and Risk-Based Techno-Economic Assessment of Tight Geothermal Reservoir Stimulation"
@@ -8,27 +7,47 @@ title: "Laboratory-Informed Near-Wellbore Flow Modelling and Risk-Based Techno-E
 type: software
 
 authors:
-  - family-names: "Shaterian Bidgoli"
+  - family-names: "ShaterianBidgoli"
     given-names: "Saeed"
+    affiliation: "Independent Researcher"
 
 version: "1.0.0"
 
+date-released: "2026-12-04"
+
+doi: "10.5281/zenodo.24827622"
+
 repository-code: "https://github.com/saeedshaterian/geothermal-reservoir-stimulation-modelling"
 
+url: "https://zenodo.org/records/24827622"
+
 license: MIT
+
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24827621"
+    description: "Concept DOI representing all versions of this research software."
 
 abstract: >-
   A laboratory-informed computational research framework for
   investigating permeability hysteresis, near-wellbore radial flow,
   hypothetical reservoir stimulation, geothermal thermal performance,
-  techno-economic feasibility, and uncertainty-aware design assessment.
-  The framework integrates experimental permeability observations,
-  analytical radial-flow solutions, finite-volume numerical modelling,
-  recovery-history interpolation, economic evaluation, Latin Hypercube
-  sampling, statistical convergence analysis, and multi-objective
-  Pareto assessment. Computational verification and author-conducted
-  cleanroom reproducibility are documented. Independent experimental
-  and field-scale validation remain pending.
+  techno-economic feasibility, and uncertainty-aware design assessment
+  of tight geothermal reservoirs. The framework integrates 72
+  experimental permeability observations from a carbonate reservoir
+  core specimen with analytical radial-flow solutions, finite-volume
+  numerical modelling, recovery-history interpolation, economic
+  evaluation, Latin Hypercube sampling, statistical convergence
+  analysis, and multi-objective Pareto assessment. Computational
+  verification includes 470 successful automated software tests,
+  43 out of 43 successful numerical output comparisons through
+  author-conducted cleanroom reproduction, and 18 out of 18 successful
+  final release audit checks. Independent experimental replication,
+  external field-scale validation, coupled thermo-hydro-mechanical
+  modelling, and site-specific calibration remain objectives for
+  future research. Software is licensed under the MIT License.
+  Public research data and documentation are licensed under
+  Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 keywords:
   - geothermal energy
